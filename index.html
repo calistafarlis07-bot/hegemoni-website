@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>HEGEMONI – Classic Magic Fantasy Board Game</title>
+
+    <!-- Fonts & Stylesheet -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Lora:wght@400;600&amp;display=swap" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- ===== HERO ===== -->
+    <header id="beranda">
+        <div>
+            <p>Kelompok 5 TMD PNJ</p>
+            <h1>HEGEMONI</h1>
+            <p class="tagline">“Dua kubu, enam benua, satu dominasi.”</p>
+            <p>
+                Sebuah dunia fantasi tempat seorang pemimpin ingin mengubah musuh menjadi kawan,
+                <br />
+                dan dikhianati oleh orang-orangnya sendiri.
+            </p>
+
+            <div class="hero-preview">
+                <img alt="Papan permainan HEGEMONI berbentuk lingkaran dengan enam benua" src="images/peta-hegemoni.jpg" />
+            </div>
+
+            <p class="spesifikasi-game">
+                <span>Classic Magic Fantasy</span>
+                <span>4–6 Pemain</span>
+                <span>30–45 Menit</span>
+                <span>Usia 13+</span>
+            </p>
+
+            <div class="baris-tombol">
+                <a class="tombol" href="#kisah">Mulai Membaca Kisahnya</a>
+                <a class="tombol tombol-garis" href="#produk">Lihat Game-nya</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== NAVIGASI UTAMA ===== -->
+    <nav>
+        <a href="#kisah">Kisah</a>
+        <a href="#sejarah">Sejarah</a>
+        <a href="#peta">Dunia</a>
+        <a href="#proses">Proses Kreatif</a>
+        <a href="#produk">Karakter</a>
+        <a href="#cara-bermain">Cara Bermain</a>
+        <a href="#komponen">Komponen</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#tim">Tim</a>
+        <a href="#kontak">Kontak</a>
+        <button class="tombol tombol-tema" id="tombol-tema" onclick="ubahTema()">Mode Terang</button>
+    </nav>
+
+    <main>
+        <!-- ===== BAB 1: KISAH ===== -->
+        <section id="kisah">
+            <div class="wadah">
+                <h2>Bab I: Awal Perpecahan</h2>
+                <h3>Latar Belakang &amp; Tujuan</h3>
+                <p>
+                    HEGEMONI memadukan inspirasi pahlawan nasional Indonesia dengan dunia fantasi klasik dan permainan strategi penguasaan wilayah. Board game ini dirancang sebagai hiburan edukatif untuk melatih strategi, komunikasi, dan kerja sama tim.
+                </p>
+                <p class="kutipan">
+                    “Ambisi mulia untuk membina lawan menjadi kawan justru diuji oleh pengkhianatan dari dalam barisan sendiri.”
+                </p>
+                <p>
+                    Kisah ini bermula dari <strong>Soeparman (Soepratman)</strong>, seorang pemimpin yang terinspirasi pahlawan komik yang tidak pernah menghakimi musuhnya. Ia membentuk komunitas untuk mendidik orang-orang jahat agar berubah menjadi baik.
+                </p>
+                <p>
+                    Namun ia berkali-kali dikhianati. Perlahan dunia terbelah menjadi dua kubu besar yang saling memperebutkan pengaruh di enam benua. Arahkan kursor ke salah satu kubu untuk mengenalnya.
+                </p>
+
+                <div class="kubu-wadah">
+                    <div class="kubu kubu-hero">
+                        <small>Kartu Kuning, penjaga keadilan</small>
+                        <h3>Hero Team</h3>
+                        <p>
+                            Dipimpin Soepratman. Berjuang menyatukan wilayah dan menjaga keadilan bersama sekutu pilihan.
+                        </p>
+                    </div>
+                    <div class="kubu kubu-ghost">
+                        <small>Kartu Cokelat, penguasa bayangan</small>
+                        <h3>Ghost Team</h3>
+                        <p>
+                            Dipimpin Dirmaniskala. Mengandalkan manuver cepat, teleportasi wilayah, dan blokade jalur lawan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== BAB 2: SEJARAH ===== -->
+        <section class="latar2" id="sejarah">
+            <div class="wadah">
+                <h2>Bab II: Akar Sejarah</h2>
+                <p>
+                    Tiga pahlawan nasional Indonesia menjadi dasar karakter dan nilai perjuangan di dunia HEGEMONI.
+                </p>
+
+                <div class="pahlawan tokoh-soedirman">
+                    <div class="lambang">⚔️</div>
+                    <div>
+                        <h3>Jenderal Soedirman</h3>
+                        <p>
+                            Keteguhan memimpin dan taktik gerilya beliau menjadi inspirasi utama karakter <strong>Soeparman / Soepratman</strong> dan <strong>Wira</strong> yang tangguh di garis depan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pahlawan tokoh-sartika">
+                    <div class="lambang">📖</div>
+                    <div>
+                        <h3>Dewi Sartika</h3>
+                        <p>
+                            Semangat mendidik dan memberdayakan sesama diadaptasi menjadi karakter <strong>Dewi Sartika</strong>, yang memberi tambahan langkah dadu bagi rekan satu tim.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pahlawan tokoh-john-lie">
+                    <div class="lambang">⚓</div>
+                    <div>
+                        <h3>Laksamana Muda John Lie</h3>
+                        <p>
+                            Kecerdikannya menembus blokade laut menginspirasi karakter <strong>Nae Lie</strong>, yang bisa bertukar posisi secara instan dengan rekan tim.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== BAB 3: PETA ===== -->
+        <section id="peta">
+            <div class="wadah">
+                <h2>Bab III: Dunia Enam Benua</h2>
+                <p>
+                    Peta melingkar berisi 36 wilayah. Pilih sebuah benua untuk melihat negaranya. Wilayah berbintang (★) adalah tempat mengambil Skill Card.
+                </p>
+
+                <div class="baris-tombol">
+                    <button class="tombol tombol-garis benua-eropa" onclick="pilihBenua('Eropa', 'Norway, Germany, United Kingdom, Italy, Spain ★, France ★')">
+                        Eropa
+                    </button>
+                    <button class="tombol tombol-garis benua-amerika-utara" onclick="pilihBenua('Amerika Utara', 'Greenland, United States, Cuba, Mexico, Guatemala ★, Canada ★')">
+                        Amerika Utara
+                    </button>
+                    <button class="tombol tombol-garis benua-amerika-selatan" onclick="pilihBenua('Amerika Selatan', 'Colombia, Peru, Venezuela, Argentina, Brazil ★, Chile ★')">
+                        Amerika Selatan
+                    </button>
+                    <button class="tombol tombol-garis benua-afrika" onclick="pilihBenua('Afrika', 'Ethiopia, Madagascar, Egypt, Nigeria, Kenya ★, Morocco ★')">
+                        Afrika
+                    </button>
+                    <button class="tombol tombol-garis benua-asia" onclick="pilihBenua('Asia', 'Japan, China, South Korea, Saudi Arabia, Indonesia ★, India ★')">
+                        Asia
+                    </button>
+                    <button class="tombol tombol-garis benua-oseania" onclick="pilihBenua('Oseania', 'Australia, New Zealand, Fiji, Papua New Guinea, Samoa ★, Tonga ★')">
+                        Oseania
+                    </button>
+                </div>
+
+                <div id="peta-info">
+                    <h3>Pilih sebuah benua</h3>
+                    <p>Klik salah satu tombol di atas untuk memulai penjelajahan.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== BAB 4: PROSES KREATIF ===== -->
+        <section class="latar2" id="proses">
+            <div class="wadah">
+                <h2>Bab IV: Di Balik Layar</h2>
+                <p>
+                    Empat tahap yang dilalui Kelompok 5 dari sebuah ide sampai menjadi prototipe cetak.
+                </p>
+
+                <div class="timeline">
+                    <div class="tahap">
+                        <small>27 April 2026</small>
+                        <h3>Ide Game dan Mekanik Inti</h3>
+                        <p>
+                            Menyusun cerita Soeparman, memilih mekanik <em>Cooperative Territory Control</em>, dan membuat sketsa awal papan melingkar serta kemasan.
+                        </p>
+                    </div>
+                    <div class="tahap">
+                        <small>8 Mei 2026</small>
+                        <h3>Penyusunan Alur Gameplay</h3>
+                        <p>
+                            Menyempurnakan <em>core loop</em>, <em>turn flow</em>, pembagian kubu Hero vs Ghost, serta aturan menang dan kalah.
+                        </p>
+                    </div>
+                    <div class="tahap">
+                        <small>28 Mei 2026</small>
+                        <h3>Desain Board, Kartu, Token, dan Rule Book</h3>
+                        <p>
+                            Mendesain visual papan, menyeimbangkan Skill Card, membuat token karakter, desain kemasan, dan naskah Rule Book.
+                        </p>
+                    </div>
+                    <div class="tahap">
+                        <small>4 Juni 2026</small>
+                        <h3>Finalisasi dan Produksi Cetak</h3>
+                        <p>
+                            Merevisi bentuk papan, menyelesaikan Character Skill Card, menata Rule Book, lalu mencetak prototipe akhir di vendor.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PRODUK: KARAKTER & SKILL ===== -->
+        <section class="latar-produk" id="produk">
+            <div class="wadah">
+                <h2>Kenali Para Tokohnya</h2>
+                <p>
+                    Klik sebuah kartu untuk membaliknya dan melihat efek skill serta kisah latarnya.
+                </p>
+
+                <div class="karakter-preview">
+                    <img alt="Enam ilustrasi karakter HEGEMONI: Soepratman, Dirmaniskala, Dewi Sartika, Nae Lie, Wira, dan Sylvia" src="images/galeri-karakter.png" />
+                </div>
+
+                <!-- Filter Kategori Karakter & Skill Card -->
+                <div class="baris-tombol">
+                    <button class="tombol" onclick="tampilkan('semua')">Semua</button>
+                    <button class="tombol" onclick="tampilkan('karakter')">Karakter (6)</button>
+                    <button class="tombol" onclick="tampilkan('skill')">Skill Card (6)</button>
+                </div>
+
+                <!-- Daftar 6 Karakter -->
+                <div id="grup-karakter">
+                    <h3>6 Karakter</h3>
+                    <div class="grid">
+                        <article class="kartu karakter-soepratman" onclick="bukaDetail('Soepratman', 'Hero Team', 'Terinspirasi Jenderal Soedirman. Pemimpin Hero Team yang membina komunitas meski dikhianati.', 'Tambah 3 langkah gerakan. Cooldown 3 Turn.')">
+                            <div class="depan">
+                                <h3>Soepratman</h3>
+                                <p>Hero Team</p>
+                                <small>Tambah 3 langkah gerakan.</small>
+                            </div>
+                        </article>
+
+                        <article class="kartu karakter-dirmaniskala" onclick="bukaDetail('Dirmaniskala', 'Ghost Team', 'Pemimpin Ghost Team yang mengandalkan manuver tak terduga untuk menguasai benua lebih cepat.', 'Teleport ke wilayah kosong di benua yang sama. Cooldown 3 Turn.')">
+                            <div class="depan">
+                                <h3>Dirmaniskala</h3>
+                                <p>Ghost Team</p>
+                                <small>Teleport ke wilayah kosong di benua yang sama.</small>
+                            </div>
+                        </article>
+
+                        <article class="kartu karakter-dewi-sartika" onclick="bukaDetail('Dewi Sartika', 'Sekutu', 'Terinspirasi pahlawan pendidikan Dewi Sartika yang selalu mendukung kemajuan sesama.', 'Pilih 1 pemain, +2 hasil dadu di giliran berikutnya. Cooldown 2 Turn.')">
+                            <div class="depan">
+                                <h3>Dewi Sartika</h3>
+                                <p>Sekutu</p>
+                                <small>Pilih 1 pemain, +2 hasil dadu di giliran berikutnya.</small>
+                            </div>
+                        </article>
+
+                        <article class="kartu karakter-nae-lie" onclick="bukaDetail('Nae Lie', 'Sekutu', 'Berang-berang berseragam maritim, terinspirasi ketangkasan Laksamana Muda John Lie.', 'Bertukar posisi instan dengan rekan tim. Cooldown 3 Turn.')">
+                            <div class="depan">
+                                <h3>Nae Lie</h3>
+                                <p>Sekutu</p>
+                                <small>Bertukar posisi instan dengan rekan tim.</small>
+                            </div>
+                        </article>
+
+                        <article class="kartu karakter-wira" onclick="bukaDetail('Wira', 'Sekutu', 'Pejuang berpeci dari era kemerdekaan, unggul dalam ekspansi cepat.', 'Langkah dadu menjadi dua kali lipat. Cooldown 3 Turn.')">
+                            <div class="depan">
+                                <h3>Wira</h3>
+                                <p>Sekutu</p>
+                                <small>Langkah dadu menjadi dua kali lipat.</small>
+                            </div>
+                        </article>
+
+                        <article class="kartu karakter-sylvia" onclick="bukaDetail('Sylvia', 'Sekutu', 'Ahli taktik yang teliti membaca peluang saat angka dadu kurang menguntungkan.', 'Memutar ulang dadu satu kali. Cooldown 2 Turn.')">
+                            <div class="depan">
+                                <h3>Sylvia</h3>
+                                <p>Sekutu</p>
+                                <small>Memutar ulang dadu satu kali.</small>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Daftar 6 Skill Card -->
+                <div id="grup-skill" style="margin-top: 36px;">
+                    <h3>6 Skill Card</h3>
+                    <div class="grid">
+                        <article class="kartu skill-shield" onclick="bukaDetail('Shield', 'Skill Card', 'Pertahanan untuk melindungi wilayah kunci dari incaran lawan.', 'Wilayahmu tidak bisa diserang hingga giliran berikutnya. Cooldown 2 Turn.')">
+                            <div class="depan">
+                                <h3>Shield</h3>
+                                <small>Wilayahmu tidak bisa diserang hingga giliran berikutnya.</small>
+                            </div>
+                        </article>
+
+                        <article class="kartu skill-diplomacy" onclick="bukaDetail('Diplomacy', 'Skill Card', 'Kartu bernilai tinggi yang bisa membalikkan keadaan di akhir permainan.', 'Mengambil 1 wilayah musuh. Cooldown 4 Turn.')">
+                            <div class="depan">
+                                <h3>Diplomacy</h3>
+                                <small>Mengambil 1 wilayah musuh.</small>
+                            </div>
+                        </article>
+
+                        <article class="kartu skill-dice-boost" onclick="bukaDetail('Dice Boost', 'Skill Card', 'Membantu pion menjangkau wilayah kosong atau titik bintang (★).', 'Tambah hasil dadumu sebanyak +2. Cooldown 2 Turn.')">
+                            <div class="depan">
+                                <h3>Dice Boost</h3>
+                                <small>Tambah hasil dadumu sebanyak +2.</small>
+                            </div>
+                        </article>
+
+                        <article class="kartu skill-block-path" onclick="bukaDetail('Block Path', 'Skill Card', 'Taktik blokade untuk membatasi gerak lawan.', 'Tutup 2 jalur lawan. Cooldown 3 Turn.')">
+                            <div class="depan">
+                                <h3>Block Path</h3>
+                                <small>Tutup 2 jalur lawan.</small>
+                            </div>
+                        </article>
+
+                        <article class="kartu skill-teleport" onclick="bukaDetail('Teleport', 'Skill Card', 'Jalan keluar dari kepungan dan membuka wilayah di benua lain.', 'Berpindah tempat langsung di giliran selanjutnya. Cooldown 3 Turn.')">
+                            <div class="depan">
+                                <h3>Teleport</h3>
+                                <small>Berpindah tempat langsung di giliran selanjutnya.</small>
+                            </div>
+                        </article>
+
+                        <article class="kartu skill-double-move" onclick="bukaDetail('Double Move', 'Skill Card', 'Menonjolkan kerja sama antar anggota kubu.', 'Tambah langkah teman se-tim sebanyak +2. Cooldown 2 Turn.')">
+                            <div class="depan">
+                                <h3>Double Move</h3>
+                                <small>Tambah langkah teman se-tim sebanyak +2.</small>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CARA BERMAIN ===== -->
+        <section class="latar-produk" id="cara-bermain" style="padding-top: 0;">
+            <div class="wadah">
+                <h2>Cara Bermain</h2>
+                <p>
+                    <strong>HEGEMONI</strong> adalah permainan strategi <em>Cooperative Territory Control</em> untuk 4 sampai 6 pemain (2 kubu), durasi 30 sampai 45 menit, untuk usia 13 tahun ke atas. Proyek mata kuliah Desain Komunikasi Visual, Kelompok 5 TMD 2A, Politeknik Negeri Jakarta.
+                </p>
+
+                <!-- Persiapan & Aturan -->
+                <div class="grid2" style="margin-top: 20px;">
+                    <div>
+                        <h3>Persiapan</h3>
+                        <ol>
+                            <li>Bagikan kartu karakter (harus ada pemimpin Hero dan Ghost).</li>
+                            <li>Hero dan Ghost suit / hompimpa untuk menentukan pemilih pertama.</li>
+                            <li>Pilih sekutu secara bergantian.</li>
+                            <li>Letakkan pion di wilayah awal masing-masing.</li>
+                            <li>Acak semua Skill Card di tengah papan.</li>
+                            <li>Siapkan token penguasaan wilayah kedua tim.</li>
+                            <li>Lempar dadu D6, angka tertinggi jalan pertama.</li>
+                        </ol>
+                    </div>
+
+                    <div>
+                        <h3>Aturan dan Kemenangan</h3>
+                        <ul>
+                            <li><strong>Batas benua:</strong> satu tim maksimal 5 wilayah per benua.</li>
+                            <li><strong>Jalur satu arah:</strong> pion tidak boleh kembali ke jalur yang baru dilalui.</li>
+                            <li><strong>Rebut wilayah:</strong> hanya lewat Skill Card Diplomacy.</li>
+                            <li><strong>Menang:</strong> kuasai <strong>22 wilayah</strong> atau buat lawan kehabisan jalur gerak.</li>
+                            <li><strong>Cooldown:</strong> setiap skill punya jeda 2 sampai 4 giliran.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Keunikan -->
+                <h3 style="margin-top: 34px;">Keunikan HEGEMONI</h3>
+                <div class="grid fitur-game">
+                    <article class="fitur-game-item">
+                        <h4>Penguasaan Wilayah</h4>
+                        <p>Enam benua dengan 36 wilayah menjadi arena strategi kedua tim.</p>
+                    </article>
+                    <article class="fitur-game-item">
+                        <h4>Kerja Sama Tim</h4>
+                        <p>Pemain menyusun strategi bersama untuk mencapai target penguasaan wilayah.</p>
+                    </article>
+                    <article class="fitur-game-item">
+                        <h4>Skill dan Taktik</h4>
+                        <p>Character Skill dan Skill Card membantu pemain mengubah jalannya permainan.</p>
+                    </article>
+                </div>
+
+                <!-- Alur Giliran Interaktif -->
+                <h3 style="margin-top: 30px;">Alur Giliran (klik fasenya)</h3>
+                <div class="baris-tombol" style="justify-content: flex-start;">
+                    <button class="tombol" onclick="pilihLangkah('Fase 1: Roll Dice', 'Lempar 1 dadu D6 untuk menentukan jumlah langkah pion.')">
+                        1. Roll Dice
+                    </button>
+                    <button class="tombol" onclick="pilihLangkah('Fase 2: Move', 'Gerakkan pion sesuai angka dadu. Tidak boleh kembali ke jalur yang baru dilalui.')">
+                        2. Move
+                    </button>
+                    <button class="tombol" onclick="pilihLangkah('Fase 3: Capture Territory', 'Berhenti di wilayah kosong? Pasang token timmu. Maksimal 5 wilayah per benua.')">
+                        3. Capture
+                    </button>
+                    <button class="tombol" onclick="pilihLangkah('Fase 4: Activate Skill', 'Berhenti tepat di wilayah berbintang (★) untuk mengambil 1 Skill Card.')">
+                        4. Skill
+                    </button>
+                    <button class="tombol" onclick="pilihLangkah('Fase 5: End Turn', 'Perbarui penguasaan wilayah, lalu giliran pindah ke pemain berikutnya.')">
+                        5. End Turn
+                    </button>
+                </div>
+
+                <div id="isi-langkah">
+                    <h3 id="judul-langkah">Fase 1: Roll Dice</h3>
+                    <p id="teks-langkah" style="margin-bottom: 0;">
+                        Lempar 1 dadu D6 untuk menentukan jumlah langkah pion.
+                    </p>
+                </div>
+
+                <!-- Simulasi Dadu -->
+                <div class="area-dadu">
+                    <div id="dadu">6</div>
+                    <div>
+                        <h3 style="color: #c9a24b;">Coba Lempar Dadu</h3>
+                        <p id="status-dadu" style="margin-bottom: 10px;">Total lemparan: 0 kali.</p>
+                        <button class="tombol" onclick="lemparDadu()">Lempar Dadu!</button>
+                    </div>
+                </div>
+
+                <!-- Tabel Komponen Fisik -->
+                <h3 id="komponen" style="margin-top: 40px;">Komponen Fisik</h3>
+                <div class="bungkus-tabel">
+                    <table>
+                        <tr>
+                            <th>Komponen</th>
+                            <th>Jumlah / Bahan</th>
+                            <th>Fungsi</th>
+                        </tr>
+                        <tr>
+                            <td>Papan / Map</td>
+                            <td>1 buah, A3 laminasi doff</td>
+                            <td>Peta 6 benua, 36 wilayah, 12 wilayah spesial, dan Skill Deck.</td>
+                        </tr>
+                        <tr>
+                            <td>Pion Karakter</td>
+                            <td>6 buah, akrilik berdiri</td>
+                            <td>Menandai posisi pemain di peta.</td>
+                        </tr>
+                        <tr>
+                            <td>Kartu Character Skill</td>
+                            <td>6 kartu, Art Carton 310 gsm</td>
+                            <td>Identitas karakter, kemampuan, dan cooldown.</td>
+                        </tr>
+                        <tr>
+                            <td>Deck Skill Card</td>
+                            <td>12 kartu (6 jenis)</td>
+                            <td>Diambil saat berhenti di wilayah berbintang.</td>
+                        </tr>
+                        <tr>
+                            <td>Dadu D6</td>
+                            <td>1 buah</td>
+                            <td>Menentukan pemain pertama dan langkah pion.</td>
+                        </tr>
+                        <tr>
+                            <td>Token Wilayah</td>
+                            <td>2 set warna</td>
+                            <td>Penanda wilayah yang direbut tim.</td>
+                        </tr>
+                        <tr>
+                            <td>Rule Book</td>
+                            <td>1 buku, HVS 210 gsm</td>
+                            <td>Panduan setup, giliran, dan syarat menang.</td>
+                        </tr>
+                        <tr>
+                            <td>Kemasan Box</td>
+                            <td>1 kotak, ornamen emas</td>
+                            <td>Wadah seluruh komponen.</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Galeri -->
+                <h3 id="galeri" style="margin-top: 40px;">Galeri</h3>
+                <div class="grid">
+                    <figure class="foto foto-board">
+                        <img alt="Peta melingkar board game HEGEMONI" src="images/peta-hegemoni.jpg" />
+                        <figcaption>Board Game Melingkar</figcaption>
+                    </figure>
+                    <figure class="foto foto-box">
+                        <img alt="Desain kemasan box HEGEMONI" src="images/galeri-box.jpg" />
+                        <figcaption>Desain Kemasan Box</figcaption>
+                    </figure>
+                    <figure class="foto foto-kartu">
+                        <img alt="Desain Skill Card dan Character Skill Card HEGEMONI" src="images/galeri-kartu.jpg" />
+                        <figcaption>Kartu Skill dan Karakter</figcaption>
+                    </figure>
+                    <figure class="foto foto-token">
+                        <img alt="Token akrilik HEGEMONI" src="images/galeri-token.png" />
+                        <figcaption>Token Akrilik</figcaption>
+                    </figure>
+                    <figure class="foto foto-rulebook">
+                        <img alt="Tampilan halaman Rule Book HEGEMONI" src="images/galeri-rulebook.jpg" />
+                        <figcaption>Layout Rule Book</figcaption>
+                    </figure>
+                    <figure class="foto foto-proses">
+                        <img alt="Dokumentasi proses pengembangan dan playtesting HEGEMONI" src="images/galeri-proses.jpeg" />
+                        <figcaption>Dokumentasi Proses</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TIM & KONTAK ===== -->
+        <section id="tim">
+            <div class="wadah">
+                <h2>Tim di Balik HEGEMONI</h2>
+
+                <h3>Pembuat Board Game (Kelompok 5 DKV TMD 2A)</h3>
+                <div class="tim">
+                    <div>
+                        <strong>Ravva Syaehhira</strong>
+                        <br />
+                        <small>Ketua, ide awal, core mechanic, rule book</small>
+                    </div>
+                    <div>
+                        <strong>Ahmad Baihaqi</strong>
+                        <br />
+                        <small>Desain board/peta, core mechanic, revisi papan</small>
+                    </div>
+                    <div>
+                        <strong>M. Akbar Hawary</strong>
+                        <br />
+                        <small>Desain skill card, balancing, produksi cetak</small>
+                    </div>
+                    <div>
+                        <strong>Marcella A. Bilqis</strong>
+                        <br />
+                        <small>Sketsa board, token, character skill card</small>
+                    </div>
+                    <div>
+                        <strong>Akbar Dyastoro</strong>
+                        <br />
+                        <small>Desain packaging, character skill card</small>
+                    </div>
+                </div>
+
+                <h3>Pengembang Website (Kelompok 5 Desain Web TMD PNJ)</h3>
+                <p>
+                    Alfarabi Failasuf (2407431015), Calista Dinda Larasati Farlis (2507431072), Rizky Ramadhannia Kusuma (2507431035)
+                </p>
+
+                <!-- Rule Book & Form Playtesting -->
+                <div id="kontak" style="margin-top: 50px;">
+                    <h2>Rule Book dan Playtesting</h2>
+                    <button class="tombol" onclick="bukaRulebook()">Tampilkan / Sembunyikan Rule Book</button>
+                    <p id="status-rulebook" style="margin-top: 10px;">Status Rule Book: tersembunyi</p>
+
+                    <div id="kotak-rulebook">
+                        <h3>Ringkasan Rule Book</h3>
+                        <ol>
+                            <li>Bagi kartu karakter (wajib ada Hero dan Ghost), suit, lalu rekrut anggota bergantian.</li>
+                            <li>Lempar dadu D6 untuk menentukan langkah pion.</li>
+                            <li>Pasang token tim di wilayah kosong yang disinggahi (maksimal 5 per benua).</li>
+                            <li>Berhenti tepat di wilayah bintang (★) untuk mengambil 1 Skill Card.</li>
+                            <li>Tim pertama yang menguasai 22 wilayah, atau membuat lawan kehabisan jalur, menang.</li>
+                        </ol>
+                        <button class="tombol" onclick="cetakRulebook()">Cetak Rule Book</button>
+                    </div>
+
+                    <h3 style="margin-top: 36px;">Ajukan Playtesting atau Hubungi Tim</h3>
+                    <form id="form-playtesting">
+                        <label for="nama">Nama Lengkap</label>
+                        <input id="nama" name="nama" placeholder="Masukkan nama kamu" type="text" />
+
+                        <label for="email">Email</label>
+                        <input id="email" name="email" placeholder="contoh@email.com" type="email" />
+
+                        <label for="pemain">Rencana Jumlah Pemain</label>
+                        <select id="pemain" name="pemain">
+                            <option value="4">4 Pemain (2 vs 2)</option>
+                            <option value="5">5 Pemain</option>
+                            <option value="6">6 Pemain (3 vs 3)</option>
+                        </select>
+
+                        <label for="tanggal">Tanggal Rencana</label>
+                        <input id="tanggal" name="tanggal" type="date" />
+
+                        <label for="pesan">Pesan</label>
+                        <textarea id="pesan" name="pesan" placeholder="Tulis pesan atau jadwal playtesting..." rows="4"></textarea>
+
+                        <div class="baris-tombol" style="justify-content: flex-start;">
+                            <button class="tombol" onclick="kirimForm()" type="button">Kirim Permintaan</button>
+                        </div>
+                        <p id="pesan-form"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== POPUP DETAIL KARAKTER & SKILL ===== -->
+    <div class="popup-detail" id="popup-detail">
+        <div class="popup-isi">
+            <button class="popup-tutup" onclick="tutupDetail()">Tutup ✕</button>
+            <h2 id="popup-judul">Detail HEGEMONI</h2>
+            <p>
+                <strong>Kategori:</strong>
+                <span id="popup-kubu"></span>
+            </p>
+            <h3>Cerita / Keterangan</h3>
+            <p id="popup-sejarah"></p>
+            <h3>Efek / Kemampuan</h3>
+            <p id="popup-skill"></p>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p><strong>HEGEMONI: Classic Magic Fantasy Board Game</strong></p>
+        <p>Proyek UAS Desain Web 2026, Teknik Multimedia Digital, Politeknik Negeri Jakarta</p>
+        <a href="#beranda">Kembali ke atas</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
